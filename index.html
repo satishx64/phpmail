@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHPMailer</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+      
+ <h2>Email sending by PHPMAIER</h2>
+   <form action="form.php" method="post">
+    <label>To Email</label>
+    <input type="email" name="to" class="form-control" required>
+
+    <label>Name</label>
+    <input type="text" name="name" class="form-control" required>
+
+    <label>Subject</label>
+    <input type="text" name="subject" class="form-control" required>
+
+    <label>Message Body</label>
+    <textarea name="msg" rows="5" class="form-control" required></textarea>
+
+    <input type="submit" name="submit_form" value="Send">
+</form>
+
+</div>
+</body>
+</html>
